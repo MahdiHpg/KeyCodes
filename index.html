@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>keyCodes</title>
+  </head>
+  <body>
+    <div class="container">
+      <input
+        id="inputKeyCodes"
+        class="inputKeyCodes"
+        type="text"
+        maxlength="1"
+        autocomplete="off"
+        placeholder="برای دیدن مشخصات یک کلید در کیبورد، آن را وارد نمایید"
+      />
+
+      <!-- after typed any keyWord -->
+      <div class="keyWordDetails" style="display: none">
+        <h1 class="keyWordTitle">M</h1>
+        <div class="boxDetials">
+          <!-- کلید وارد شده -->
+          <div class="box">
+            <h2>event.key</h2>
+            <p class="keyWordTitle boxValue">M</p>
+          </div>
+          <div class="box">
+            <h2>event.location</h2>
+            <p class="keyWordLocation boxValue">0</p>
+          </div>
+          <div class="box">
+            <h2>event.which</h2>
+            <p class="keyWordWhich boxValue">0</p>
+          </div>
+          <div class="box">
+            <h2>event.code</h2>
+            <p class="keyWordCode boxValue">KeyM</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
